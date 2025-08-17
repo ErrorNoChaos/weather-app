@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Weather App</title>
+  <style>
+    body {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+      font-family: Arial, sans-serif;
+      text-align: center;
+      padding: 20px;
+      background: linear-gradient(to bottom, #87ceeb, #f0f8ff);
+      margin: 0;
+    }
+    .container {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: space-around;
+      width: 400px;
+      max-width: 90%;
+      min-height: 400px;
+      background: #e4e4e4;
+      border-radius: 12px;
+      box-shadow: 0 15px 16px rgba(0,0,0,0.2);
+      padding: 20px;
+    }
+    h1 {
+      margin-bottom: 10px;
+    }
+    h4 {
+      margin-top: 0;
+      margin-bottom: 20px;
+      color: #444;
+      font-weight: normal;
+    }
+    input {
+      padding: 10px;
+      width: 85%;
+      margin-bottom: 10px;
+      border-radius: 8px;
+      border: 1px solid #ccc;
+      font-size: 16px;
+    }
+    button {
+      padding: 10px 15px;
+      border: none;
+      border-radius: 8px;
+      background: #007bff;
+      color: white;
+      cursor: pointer;
+      font-size: 16px;
+      transition: 0.3s;
+    }
+    button:hover {
+      background: #0056b3;
+    }
+    .result {
+      margin-top: 20px;
+      font-size: 18px;
+    }
+
+    /* 📱 Responsive design */
+    @media (max-width: 650px) {
+      .container {
+        width: 97%;
+        height: auto;
+        padding: 15px;
+      }
+      h1 {
+        
+        font-size: 24px;
+      }
+      h4 {
+        font-size: 14px;
+      }
+      input, button {
+        font-size: 14px;
+        padding: 8px;
+      }
+      .result {
+        font-size: 16px;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <h1>🌤 Weather App</h1>
+    <h4>Made with ❤️ by Fahad Ahmed Mahdi</h4>
+    <input type="text" id="cityInput" placeholder="Enter city name">
+    <button onclick="getWeather()">Get Weather</button>
+    <div class="result" id="result"></div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
